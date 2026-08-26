@@ -87,7 +87,7 @@ python3 WpSecc.py --rce http://target \
 
 ## License
 
-[MIT License + Commons Clause](LICENSE)
+[MIT License + Commons Clause](https://github.com/Ka01nq/WpScc/blob/main/Ka01nq%20Security%20License%20(KSL))
 
 This project is free for personal and authorized security testing use.
 Commercial use and hosting as a managed service requires a separate license.
