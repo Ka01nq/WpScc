@@ -100,8 +100,6 @@ docker compose logs -f wpcli
 # Wait for "LAB READY"
 ```
 
-**Default credentials:** `admin` / `Admin!2345`
-
 ---
 
 ## License
