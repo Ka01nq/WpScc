@@ -586,38 +586,10 @@ WpSecc.py (1973 baris)
 ```
 
 ---
-
-## Keterbatasan & Catatan Lab
-
-### Lingkungan Pengujian
-
-Tool ini dirancang untuk diuji terhadap **wp2shell lab** (https://github.com/0xsha/wp2shell):
-
-```bash
-# Clone lab
-git clone https://github.com/0xsha/wp2shell /sdcard/Lab
-
-# Jalankan lab
-cd /sdcard/Lab/lab
-docker compose -f docker-compose.yml up -d
-
-# Tunggu sampai "LAB READY" muncul di logs
-docker compose -f docker-compose.yml logs -f wpcli
-
-# Target: http://localhost:8080
-# Admin: admin / Admin!2345
-```
-
-**Variants lab:**
-- `docker-compose.yml` — WP 6.9.4 + MariaDB 11 (port 8080) — untuk CVE-2026-63030
-- `docker-compose.sqli.yml` — WP 6.8.3 (port 8082) — untuk CVE-2026-60137 SQLi-only
-- `docker-compose.matrix.yml` — Parameterized untuk cross-version testing
-
 ### Catatan Penting
 
-1. **Docker diperlukan** untuk menjalankan lab secara lokal. Tanpa Docker, tool tetap bisa dijalankan tapi butuh target aktif.
-2. **`--rce` mode** mencoba membuat admin baru. Jika target sudah patched untuk CVE-2026-63030, mode ini akan gagal.
-3. **`--sqli` mode** membutuhkan facilitating endpoint yang vulnerable ke CVE-2026-60137. Tidak semua WordPress instance memiliki endpoint seperti ini.
-4. **TLS verification dinonaktifkan** secara default untuk kompatibilitas dengan lab/self-signed certs.
-5. **Rate limiting:** Default delay 0.15 detik antar request. Naikkan dengan `--delay` dan `--repeats` jika target sensitif terhadap rate limit.
-6. **Post-auth modes** (`--shell`, `--root-prereq`) membutuhkan credential admin yang valid atau keberhasilan pre-auth admin creation.
+1. **`--rce` mode** mencoba membuat admin baru. Jika target sudah patched untuk CVE-2026-63030, mode ini akan gagal.
+2. **`--sqli` mode** membutuhkan facilitating endpoint yang vulnerable ke CVE-2026-60137. Tidak semua WordPress instance memiliki endpoint seperti ini.
+3. **TLS verification dinonaktifkan** secara default untuk kompatibilitas dengan lab/self-signed certs.
+4. **Rate limiting:** Default delay 0.15 detik antar request. Naikkan dengan `--delay` dan `--repeats` jika target sensitif terhadap rate limit.
+5. **Post-auth modes** (`--shell`, `--root-prereq`) membutuhkan credential admin yang valid atau keberhasilan pre-auth admin creation.
