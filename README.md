@@ -83,23 +83,6 @@ python3 WpSecc.py --rce http://target \
 
 ---
 
-## Lab Setup
-
-```bash
-git clone https://github.com/0xsha/wp2shell /tmp/lab
-cd /tmp/lab/lab
-
-# Main lab (WP 6.9.4, port 8080)
-docker compose up -d
-
-# SQLi-only lab (WP 6.8.3, port 8082)
-docker compose -f docker-compose.sqli.yml up -d
-
-# Check readiness
-docker compose logs -f wpcli
-# Wait for "LAB READY"
-```
-
 ---
 
 ## License
