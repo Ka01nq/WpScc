@@ -1,0 +1,97 @@
+Ka01nq Non-Commercial Security Software License
+
+Copyright (c) 2026 Ka01nq — Fsociety
+
+Original Repository: https://github.com/Ka01nq/wpscc
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to use,
+copy, modify, and distribute the Software, subject to the following conditions:
+
+1. NON-COMMERCIAL USE
+
+The Software may be used, copied, modified, and distributed solely for
+personal, educational, research, and authorized security testing purposes.
+
+Commercial use is NOT permitted without prior written permission from the
+copyright holder, Ka01nq.
+
+Commercial use includes, but is not limited to:
+
+(a) selling the Software or modified versions of the Software;
+(b) offering the Software as a paid service, SaaS, or managed service;
+(c) incorporating the Software into a commercial product or service;
+(d) using the Software as part of a paid security testing platform or service;
+(e) distributing the Software or a modified version for commercial gain.
+
+For commercial licensing inquiries, contact the copyright holder.
+
+2. ATTRIBUTION REQUIREMENT
+
+Any copy, fork, modified version, or redistribution of the Software must
+retain the following attribution:
+
+Copyright (c) 2026 Ka01nq — Fsociety
+
+Original Repository:
+https://github.com/Ka01nq/wpscc
+
+The name "Ka01nq" and the original repository link must not be removed,
+obscured, or replaced in redistributed or modified versions.
+
+3. MODIFICATIONS
+
+You are permitted to modify the Software for permitted non-commercial
+purposes.
+
+Modified versions must clearly indicate that changes were made and must
+retain the original attribution and repository information described above.
+
+4. DISTRIBUTION
+
+You may distribute original or modified copies of the Software free of
+charge, provided that:
+
+(a) this license remains included;
+(b) the original copyright notice remains intact;
+(c) the name "Ka01nq" remains visible;
+(d) the original repository link remains visible; and
+(e) the Software is not distributed for commercial gain.
+
+5. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE
+OR OTHER DEALINGS IN THE SOFTWARE.
+
+6. SECURITY TESTING
+
+This Software is intended for legitimate security research, education,
+laboratory environments, and authorized security testing only.
+
+The user is responsible for obtaining appropriate authorization before
+testing systems that they do not own or control.
+
+7. COMMERCIAL LICENSE
+
+If you wish to use, distribute, integrate, host, or otherwise utilize the
+Software for commercial purposes, you must obtain separate written
+permission or a commercial license from Ka01nq.
+
+Contact:
+
+Telegram: fsosia404
+Discord: kinryy72
+TikTok: ka01nq
+
+---
+
+This is a custom license created for the Ka01nq wpscc project.
+
+It is NOT the standard MIT License and should not be represented as the
+standard MIT License.
