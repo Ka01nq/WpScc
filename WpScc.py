@@ -11,9 +11,9 @@
 
 
 
-                    Dev Is Ka01nq || Fsociety
+                    Dev Is Ka01nq || Amba Sing
 =========================================================================
-telegram:fsosia404
+telegram:ka01nq
 discord:kinryy72
 tiktok:ka01nq
 =========================================================================
@@ -70,9 +70,9 @@ BANNER = r"""
 
 
 
-                    Dev Is Ka01nq || Fsociety
+                    Dev Is Ka01nq || Amba Sing
 =========================================================================
-telegram:fsosia404
+telegram:ka01nq
 discord:kinryy72
 tiktok:ka01nq
 =========================================================================
